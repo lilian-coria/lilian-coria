@@ -35,5 +35,4 @@ _Noviembre 2024 – Presente_
 - **E-commerce "Tienda Rock"** – Proyecto de carrito de compras con JavaScript y diseño responsivo.
 - **Landing Page Freelance** – Maquetada desde cero con HTML, CSS y Flexbox.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=lilian-coria&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lilian-coria&layout=compact&theme=tokyonight)
